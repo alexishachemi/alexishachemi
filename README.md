@@ -29,7 +29,7 @@ Let's [connect on github](https://github.com/alexishachemi)!
 
 | Name                                                                              | Description                                                                                |
 | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| [**Zappy**](https://github.com/alexishachemi/zappy)                               | Game where teams of AI players face off to be the first to evolve to the last level.       |
+| [**Zappy**](https://github.com/alexishachemi/zappy)                               | Game where teams of scripted players face off to be the first to evolve to the last level. |
 | [**MyVillage**](https://github.com/alexishachemi/my_village)                      | Procedural village generator with complete interior and exterior generation.               |
 | [**Godot-SMC**](https://github.com/alexishachemi/godot-smc)                       | Simple finite State Machine and Component Manager for Godot 4.                             |
 | [**SockNet**](https://github.com/alexishachemi/socknet)                           | TCP network interface using C sockets.                                                     |
